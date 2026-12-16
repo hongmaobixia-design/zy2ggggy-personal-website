@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="zy2ggggy personal archive">
+    <title>LIVE | zy2ggggy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="live-page">
+<header class="site-header">
+    <div class="wrap navbar"><a class="brand" href="../index.html">zy2ggggy<sup>®</sup></a>
+        <nav class="nav-links"><a class="" href="../index.html">HOME</a><a class="" href="../about/index.html">ABOUT</a><a
+                class="" href="../music/index.html">MUSIC</a><a class="active" href="../live/index.html">LIVE</a><a
+                class="" href="../journal/index.html">JOURNAL</a><a class="" href="../creative/index.html">CREATIVE</a>
+        </nav>
+        <button class="menu-btn" aria-expanded="false">MENU</button>
+    </div>
+</header>
+<main>
+    <section class="page-hero wrap reveal">
+        <div class="eyebrow">03 / LIVE & FAN DIARY</div>
+        <h1>NIGHTS TO REMEMBER.</h1>
+        </section>
+    <section class="live-kinetic wrap reveal">
+    <div class="kinetic-heading">
+        <span class="eyebrow">A COLLECTION OF MOMENTS</span>
+        <p>EVERY MOMENT HAS ITS OWN RHYTHM.</p >
+    </div>
+
+    <div class="kinetic-field" id="kineticField" aria-label="Floating letters">
+    <!-- 字母和线条由 JavaScript 自动生成 -->
+</div>
+
+<!-- LIVE MEMORY GALLERY -->
+<section class="live-memory-gallery wrap reveal">
+
+    <div class="memory-photo"
+         data-note="哇，第一次看fanmeeting，还有巨大的人偶出场，好有意思！。">
+        <img src="../assets/images/moment1.jpg" alt="演出记忆一">
+        <span class="photo-index">01</span>
+    </div>
+
+    <div class="memory-photo"
+         data-note="在人群里一起唱Fix You的感觉超级棒，第一次这么近看马丁，Coldplay现场真的好感动!!!">
+        <img src="../assets/images/moment2.jpg" alt="演出记忆二">
+        <span class="photo-index">02</span>
+    </div>
+
+    <div class="memory-photo"
+         data-note="The Weeknd的舞美视觉太精彩了，而且每首歌都衔接的很好!">
+        <img src="../assets/images/moment3.jpg" alt="演出记忆三">
+        <span class="photo-index">03</span>
+    </div>
+
+    <div class="memory-photo"
+         data-note="酷玩专属👓眼镜视角">
+        <img src="../assets/images/moment4.jpg" alt="演出记忆四">
+        <span class="photo-index">03</span>
+    </div>
+
+    <div class="memory-photo"
+         data-note="我终于看到林娜琏了。终于听见What is Love?谁来了都要画一个问号再走❓❤️">
+        <img src="../assets/images/moment5.jpg" alt="演出记忆五">
+        <span class="photo-index">03</span>
+    </div>
+
+    <div class="memory-photo"
+         data-note="大名鼎鼎的机械姬（头真的会动，而且跟着盆栽动，眼睛还会发射激光🤖">
+        <img src="../assets/images/moment6.jpg" alt="演出记忆六">
+        <span class="photo-index">03</span>
+    </div>
+
+</section>
+
+<!-- 鼠标跟随的感想便签 -->
+<div class="memory-note" id="memoryNote"></div>
+
+    <section class="wrap section">
+    <div class="section-head">
+        <h2>Live moments</h2>
+        <span>MEMORIES IN MOTION</span>
+    </div>
+
+    <div class="grid">
+
+        <article class="tile">
+            <button class="video-open" data-video="../assets/video/IMG_6070.MOV">
+                    <img src="../assets/images/video1.jpg" alt="The night">
+                    <span class="play-icon">▶</span>
+            </button>
+            <div class="tile-body">
+                <h3>Seoul-itzy</h3>
+                <p>终于看到高中心心念念的itzy</p >
+            </div>
+        </article>
+
+        <article class="tile">
+            <button class="video-open" data-video="../assets/video/IMG_4132.MOV">
+                    <img src="../assets/images/video2.jpg" alt="The moment">
+                    <span class="play-icon">▶</span>
+            </button>
+            <div class="tile-body">
+                <h3>#ColdplaySeoul</h3>
+                <p>Lights will guide you home</p >
+            </div>
+        </article>
+
+        <article class="tile">
+            <button class="video-open" data-video="../assets/video/XGOP1502.MOV">
+                    <img src="../assets/images/video3.jpg" alt="The moment">
+                    <span class="play-icon">▶</span>
+            </button>
+            <div class="tile-body">
+                <h3>SEOUL-Coldplay</h3>
+                <p>If a moment is all we are......</p >
+            </div>
+        </article>
+
+    </div>
+</section>
+
+</main>
+<!-- 视频弹窗 -->
+<div class="video-modal" id="videoModal">
+    <div class="video-modal-content">
+        <button class="video-close" id="videoClose">×</button>
+        <video id="modalVideo" controls playsinline></video>
+    </div>
+</div>
+<section class="wrap form-panel">
+    <div class="eyebrow">A NOTE TO THE ARCHIVE</div>
+    <h2>Say hello.</h2>
+    <p>如果你也喜欢这些内容，欢迎留下邮箱和一段话。</p>
+    <form class="contact-form">
+        <div class="form-grid">
+            <div class="field"><label>EMAIL / 邮箱</label><input name="email" type="email"
+                                                                 placeholder="name@example.com" required></div>
+            <div class="field"><label>PASSWORD / 演示验证</label><input name="password" type="password"
+                                                                                  placeholder="至少8位，含字母和数字"></div>
+            <div class="field full"><label>MESSAGE / 留言</label><textarea name="message"
+                                                                           placeholder="Write something..."></textarea>
+            </div>
+        </div>
+        <button class="btn" type="submit">SEND A NOTE <span>↗</span></button>
+        <div class="form-message" aria-live="polite"></div>
+    </form>
+</section>
+<footer>
+    <div class="wrap footer-row">
+        <div>
+            <div class="footer-brand">zy2ggggy<sup>®</sup></div>
+            <div>PERSONAL ARCHIVE · MADE WITH CURIOSITY</div>
+        </div>
+        <div>
+            <div class="clock" id="clock"></div>
+            <div style="margin-top:7px">© 2026 zy2ggggy. All rights reserved.</div>
+            <div>姓名：曾玥　学号：2407124003</div>
+        </div>
+    </div>
+</footer>
+<div class="modal" id="site-modal">
+    <div class="modal-box">
+        <button data-close aria-label="关闭">×</button>
+        <div class="eyebrow">A SMALL NOTE</div>
+        <h2>Thanks for being here.</h2>
+        <p style="color:var(--muted)">这个栏目会随着新的音乐、照片和经历慢慢更新。</p></div>
+</div>
+<script src="../assets/js/main.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const field = document.getElementById("kineticField");
+
+    if (!field) return;
+
+    const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    const total = 180;
+    const drops = [];
+
+    // 随机生成字母和线条
+    for (let i = 0; i < total; i++) {
+        const drop = document.createElement("div");
+        drop.className = "kinetic-drop";
+
+        const inner = document.createElement("div");
+        inner.className = "kinetic-drop-inner";
+
+        const line = document.createElement("span");
+        line.className = "kinetic-line";
+
+        const letter = document.createElement("span");
+        letter.className = "kinetic-letter";
+        letter.textContent =
+            letters[Math.floor(Math.random() * letters.length)];
+
+        const x = Math.random() * 100;
+        const y = Math.random() * 48;
+        const height = 65 + Math.random() * 280;
+        const size = 9 + Math.random() * 12;
+
+        drop.style.left = x + "%";
+        drop.style.top = y + "%";
+        drop.style.setProperty("--push-x", "0px");
+        drop.style.setProperty("--push-y", "0px");
+
+        line.style.setProperty("--line-height", height + "px");
+
+        letter.style.setProperty("--letter-size", size + "px");
+        letter.style.setProperty(
+            "--letter-color",
+            Math.random() > 0.7 ? "#68717e" : "#252a32"
+        );
+        letter.style.setProperty(
+            "--letter-weight",
+            Math.random() > 0.75 ? "600" : "400"
+        );
+
+        inner.style.setProperty(
+            "--float-time",
+            (4 + Math.random() * 6) + "s"
+        );
+        inner.style.setProperty(
+            "--float-delay",
+            (-Math.random() * 8) + "s"
+        );
+
+        inner.appendChild(line);
+        inner.appendChild(letter);
+        drop.appendChild(inner);
+        field.appendChild(drop);
+
+        drops.push(drop);
+    }
+
+    // 鼠标靠近时，线条和字母柔和地避开鼠标
+    field.addEventListener("pointermove", function (event) {
+        const rect = field.getBoundingClientRect();
+
+        const mouseX = event.clientX - rect.left;
+        const mouseY = event.clientY - rect.top;
+
+        drops.forEach(function (drop) {
+            const x = drop.offsetLeft;
+            const y = drop.offsetTop + drop.offsetHeight * 0.5;
+
+            const dx = x - mouseX;
+            const dy = y - mouseY;
+            const distance = Math.sqrt(dx * dx + dy * dy);
+
+            const radius = 150;
+
+            if (distance < radius && distance > 0) {
+                const force = Math.pow(1 - distance / radius, 2);
+                const push = force * 38;
+
+                drop.style.setProperty(
+                    "--push-x",
+                    (dx / distance * push) + "px"
+                );
+
+                drop.style.setProperty(
+                    "--push-y",
+                    (dy / distance * push) + "px"
+                );
+            } else {
+                drop.style.setProperty("--push-x", "0px");
+                drop.style.setProperty("--push-y", "0px");
+            }
+        });
+    });
+
+    // 鼠标离开后，慢慢回到原位
+    field.addEventListener("pointerleave", function () {
+        drops.forEach(function (drop) {
+            drop.style.setProperty("--push-x", "0px");
+            drop.style.setProperty("--push-y", "0px");
+        });
+    });
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const photos = document.querySelectorAll(".memory-photo");
+
+    const note = document.createElement("div");
+    note.className = "memory-note";
+    document.body.appendChild(note);
+
+    function showNote(text, x, y) {
+        note.textContent = text;
+        note.style.left = Math.min(x + 18, window.innerWidth - 260) + "px";
+        note.style.top = Math.min(y + 18, window.innerHeight - 160) + "px";
+        note.classList.add("show");
+    }
+
+    function hideNote() {
+        note.classList.remove("show");
+    }
+
+    photos.forEach(function (photo) {
+        photo.addEventListener("mouseenter", function (e) {
+            showNote(photo.dataset.note, e.clientX, e.clientY);
+        });
+
+        photo.addEventListener("mousemove", function (e) {
+            showNote(photo.dataset.note, e.clientX, e.clientY);
+        });
+
+        photo.addEventListener("mouseleave", hideNote);
+
+        photo.addEventListener("click", function (e) {
+            showNote(photo.dataset.note, e.clientX, e.clientY);
+        });
+    });
+
+    document.addEventListener("click", function (e) {
+        if (!e.target.closest(".memory-photo")) {
+            hideNote();
+        }
+    });
+});
+</script>
+<script>
+const modal = document.getElementById("videoModal");
+const modalVideo = document.getElementById("modalVideo");
+const closeBtn = document.getElementById("videoClose");
+
+document.querySelectorAll(".video-open").forEach(button => {
+    button.addEventListener("click", () => {
+        modalVideo.src = button.dataset.video;
+        modal.classList.add("show");
+        modalVideo.play();
+    });
+});
+
+function closeVideo() {
+    modalVideo.pause();
+    modalVideo.removeAttribute("src");
+    modalVideo.load();
+    modal.classList.remove("show");
+}
+
+closeBtn.addEventListener("click", closeVideo);
+
+modal.addEventListener("click", event => {
+    if (event.target === modal) {
+        closeVideo();
+    }
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        closeVideo();
+    }
+});
+
+</script>
+</body>
+
+</body>
+</html>

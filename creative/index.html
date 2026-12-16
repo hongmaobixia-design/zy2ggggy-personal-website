@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="zy2ggggy personal archive">
+    <title>CREATIVE | zy2ggggy</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap navbar"><a class="brand" href="../index.html">zy2ggggy<sup>®</sup></a>
+        <nav class="nav-links"><a class="" href="../index.html">HOME</a><a class="" href="../about/index.html">ABOUT</a><a
+                class="" href="../music/index.html">MUSIC</a><a class="" href="../live/index.html">LIVE</a><a class=""
+                                                                                                              href="../journal/index.html">JOURNAL</a><a
+                class="active" href="../creative/index.html">CREATIVE</a></nav>
+        <button class="menu-btn" aria-expanded="false">MENU</button>
+    </div>
+</header>
+
+<main class="creative-page">
+
+    <!-- HERO -->
+    <section class="page-hero wrap reveal">
+        <div class="eyebrow">05 / LEARNING & MAKING</div>
+
+        <h1>IDEAS INTO REAL THINGS.</h1>
+
+        <p>
+            A space for experiments, projects and future plans.<br>
+            把好奇心变成作品，把想法变成现实。
+        </p >
+
+        <div class="creative-scroll">
+            SCROLL TO EXPLORE ↓
+        </div>
+    </section>
+
+
+    <!-- SELECTED WORKS -->
+    <section class="creative-works wrap">
+
+        <div class="creative-heading">
+            <div>
+                <div class="eyebrow">01 — SELECTED WORKS</div>
+                <h2>A collection<br>of explorations.</h2>
+            </div>
+
+            <span class="mono">2026 — PRESENT</span>
+        </div>
+
+
+        <!-- 不规则作品图片墙 -->
+        <div class="creative-gallery">
+
+            <!-- 01 主视觉大图 -->
+            <article class="creative-item item-large"
+                     data-title="Personal Archive"
+                     data-type="WEB DESIGN"
+                     data-description="A personal website built with HTML, CSS and JavaScript.">
+
+                <img src="../assets/images/web.jpg"
+                     alt="Personal Archive">
+
+                <div class="creative-overlay">
+                    <span>01 / WEB DESIGN</span>
+                    <h3>Personal Archive</h3>
+                    <p>Designing my own digital space ↗</p >
+                </div>
+            </article>
+
+
+            <!-- 02 -->
+            <article class="creative-item item-tall"
+                     data-title="Lefty"
+                     data-type="PRODUCT IDEA"
+                     data-description="一个秘密app,仍在开发...">
+
+                <img src="../assets/images/lefty.jpg"
+                     alt="lefty">
+
+                <div class="creative-overlay">
+                    <span>02 / PRODUCT IDEA</span>
+                    <h3>Lefty</h3>
+                    <p>The Interface Should Adapt to You. ↗</p >
+                </div>
+            </article>
+
+
+            <!-- 03 -->
+            <article class="creative-item item-small"
+                     data-title="Data Exploration"
+                     data-type="DATA PROJECT"
+                     data-description="Data cleaning, analysis and visualization experiments.">
+
+                <img src="../assets/images/data.png"
+                     alt="Data Exploration">
+
+                <div class="creative-overlay">
+                    <span>03 / DATA PROJECT</span>
+                    <h3>Data Exploration</h3>
+                    <p>Finding stories in data ↗</p >
+                </div>
+            </article>
+
+
+            <!-- 04 -->
+            <article class="creative-item item-wide"
+                     data-title="Learning Sound"
+                     data-type="MUSIC PRODUCTION"
+                     data-description="Exploring music production, sound design and creative ideas.">
+
+                <img src="../assets/images/beat.png"
+                     alt="Learning Sound">
+
+                <div class="creative-overlay">
+                    <span>04 / MUSIC PRODUCTION</span>
+                    <h3>Learning Sound</h3>
+                    <p>Exploring the world of sound ↗</p >
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- LEARNING -->
+    <section class="creative-learning wrap">
+
+        <div class="eyebrow">02 — CURRENTLY EXPLORING</div>
+
+        <h2>Still learning.<br>
+            Still creating.</h2>
+
+        <div class="learning-list">
+
+            <div class="learning-row">
+                <span>01</span>
+                <h3>TECH / DIGITAL</h3>
+                <p>HTML · CSS · JavaScript · Python · SQL</p >
+                <span>↗</span>
+            </div>
+
+            <div class="learning-row">
+                <span>02</span>
+                <h3>PRODUCT / DESIGN</h3>
+                <p>UI Design · Digital Products · Interaction</p >
+                <span>↗</span>
+            </div>
+
+            <div class="learning-row">
+                <span>03</span>
+                <h3>ART / SOUND</h3>
+                <p>Music Production · Photography · Visual Art</p >
+                <span>↗</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECT DETAIL POPUP -->
+    <div class="creative-modal" id="creativeModal">
+        <div class="creative-modal-content">
+            <button class="creative-modal-close"
+                    id="creativeModalClose">×</button>
+
+            <div class="eyebrow" id="modalType"></div>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p >
+        </div>
+    </div>
+
+</main>
+
+<section class="wrap form-panel">
+    <div class="eyebrow">A NOTE TO THE ARCHIVE</div>
+    <h2>Say hello.</h2>
+    <p>如果你也喜欢这些内容，欢迎留下邮箱和一段话。</p>
+    <form class="contact-form">
+        <div class="form-grid">
+            <div class="field"><label>EMAIL / 邮箱</label><input name="email" type="email"
+                                                                 placeholder="name@example.com" required></div>
+            <div class="field"><label>PASSWORD / 演示验证</label><input name="password" type="password"
+                                                                                  placeholder="至少8位，含字母和数字"></div>
+            <div class="field full"><label>MESSAGE / 留言</label><textarea name="message"
+                                                                           placeholder="Write something..."></textarea>
+            </div>
+        </div>
+        <button class="btn" type="submit">SEND A NOTE <span>↗</span></button>
+        <div class="form-message" aria-live="polite"></div>
+    </form>
+</section>
+<footer>
+    <div class="wrap footer-row">
+        <div>
+            <div class="footer-brand">zy2ggggy<sup>®</sup></div>
+            <div>PERSONAL ARCHIVE · MADE WITH CURIOSITY</div>
+        </div>
+        <div>
+            <div class="clock" id="clock"></div>
+            <div style="margin-top:7px">© 2026 zy2ggggy. All rights reserved.</div>
+            <div>姓名：曾玥　学号：2407124003</div>
+        </div>
+    </div>
+</footer>
+<div class="modal" id="site-modal">
+    <div class="modal-box">
+        <button data-close aria-label="关闭">×</button>
+        <div class="eyebrow">A SMALL NOTE</div>
+        <h2>Thanks for being here.</h2>
+        <p style="color:var(--muted)">这个栏目会随着新的音乐、照片和经历慢慢更新。</p></div>
+</div>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
